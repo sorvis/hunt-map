@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#1f2a1c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Hunt Map">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Hunt Map</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="map"></div>
+
+<!-- Where-am-I banner -->
+<div id="banner" class="banner hidden" role="status">
+  <div class="b-main"><span id="b-title">—</span></div>
+  <div class="b-sub" id="b-sub"></div>
+</div>
+
+<div id="loading" class="pill hidden">Loading lines…</div>
+<div id="netpill" class="pill net hidden">📵 No signal — using saved maps &amp; lines</div>
+<div id="hint" class="pill hint hidden"></div>
+<div id="crosshair" class="crosshair hidden"></div>
+
+<!-- Track stats strip -->
+<div id="trackbar" class="trackbar hidden">
+  <span class="rec-dot"></span><span id="tb-time">0m 0s</span>
+  <span id="tb-dist">0 yd</span>
+  <span id="tb-acc" class="muted"></span>
+</div>
+
+<!-- Navigate-to readout -->
+<div id="navbar" class="navbar hidden">
+  <div><b id="nav-name"></b></div>
+  <div id="nav-info"></div>
+  <button id="nav-stop" class="link">Stop</button>
+</div>
+
+<!-- Right-side map buttons -->
+<div class="fab-col">
+  <button id="btn-layers" class="fab" title="Layers" aria-label="Layers">
+    <svg viewBox="0 0 24 24"><path d="M12 3 2 8l10 5 10-5-10-5zm-8.5 9L12 16.3 20.5 12 22 12.8 12 18 2 12.8z"/></svg>
+  </button>
+  <button id="btn-locate" class="fab" title="My location" aria-label="My location">
+    <svg viewBox="0 0 24 24"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zm9 3h-2.07A7 7 0 0 0 13 5.07V3h-2v2.07A7 7 0 0 0 5.07 11H3v2h2.07A7 7 0 0 0 11 18.93V21h2v-2.07A7 7 0 0 0 18.93 13H21v-2zm-9 6a5 5 0 1 1 0-10 5 5 0 0 1 0 10z"/></svg>
+  </button>
+</div>
+
+<!-- Bottom toolbar -->
+<nav class="toolbar">
+  <button id="btn-track"><span class="ico">⏺</span><span>Track</span></button>
+  <button id="btn-note"><span class="ico">📍</span><span>Note</span></button>
+  <button id="btn-list"><span class="ico">☰</span><span>Saved</span></button>
+  <button id="btn-menu"><span class="ico">⚙</span><span>More</span></button>
+</nav>
+
+<!-- Bottom sheet (content swapped per panel) -->
+<div id="sheet-bg" class="sheet-bg hidden"></div>
+<section id="sheet" class="sheet hidden" aria-modal="true" role="dialog">
+  <div class="grab"></div>
+  <div id="sheet-body"></div>
+</section>
+
+<div id="toast" class="toast hidden"></div>
+
+<input id="photo-input" type="file" accept="image/*" capture="environment" hidden>
+<input id="import-input" type="file" accept=".json,.gpx,.geojson,.kml,application/json,application/gpx+xml" hidden>
+
+<script src="vendor/leaflet/leaflet.js"></script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

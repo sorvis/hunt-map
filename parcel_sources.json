@@ -1,0 +1,330 @@
+{
+ "Adams": {
+  "url": "https://maps.pasda.psu.edu/arcgis/rest/services/pasda/AdamsCounty/MapServer/2",
+  "layer": "Adams County Parcels 202607",
+  "owner": null,
+  "id": "Parcel_ID",
+  "acres": null,
+  "maxRecords": 2000
+ },
+ "Allegheny": {
+  "url": "https://maps.pasda.psu.edu/arcgis/rest/services/pasda/AlleghenyCounty/MapServer/25",
+  "layer": "Allegheny County Parcels 202612",
+  "owner": null,
+  "id": "PIN",
+  "acres": "CALCACREAG",
+  "maxRecords": 2000
+ },
+ "Bedford": {
+  "url": "https://maps.pasda.psu.edu/arcgis/rest/services/pasda/BedfordCounty/MapServer/0",
+  "layer": "BedfordCountyParcels202307",
+  "owner": "OWNER_NAME",
+  "id": null,
+  "acres": "ACRES",
+  "maxRecords": 2000
+ },
+ "Berks": {
+  "url": "https://maps.pasda.psu.edu/arcgis/rest/services/pasda/BerksCounty/MapServer/6",
+  "layer": "Berks County - Parcels 202601",
+  "owner": "NAME1",
+  "id": "PIN",
+  "acres": "ACREAGE",
+  "maxRecords": 2000
+ },
+ "Blair": {
+  "url": "https://maps.pasda.psu.edu/arcgis/rest/services/pasda/BlairCounty/MapServer/2",
+  "layer": "Blair County Parcels 202601",
+  "owner": null,
+  "id": null,
+  "acres": null,
+  "maxRecords": 2000
+ },
+ "Bradford": {
+  "url": "https://maps.pasda.psu.edu/arcgis/rest/services/pasda/BradfordCounty/MapServer/5",
+  "layer": "Bradford County - Parcels 202511",
+  "owner": null,
+  "id": "ParcelJoin",
+  "acres": "ACREAGE",
+  "maxRecords": 2000
+ },
+ "Bucks": {
+  "url": "https://maps.pasda.psu.edu/arcgis/rest/services/pasda/BucksCounty/MapServer/17",
+  "layer": "Bucks County - Parcels 202605",
+  "owner": "OWNER1",
+  "id": "PARCEL_NUM",
+  "acres": null,
+  "maxRecords": 2000
+ },
+ "Butler": {
+  "url": "https://maps.pasda.psu.edu/arcgis/rest/services/pasda/ButlerCounty/MapServer/0",
+  "layer": "Butler County Parcels 202304",
+  "owner": null,
+  "id": "PIN",
+  "acres": null,
+  "maxRecords": 2000
+ },
+ "Cambria": {
+  "url": "https://maps.pasda.psu.edu/arcgis/rest/services/pasda/CambriaCounty/MapServer/13",
+  "layer": "Cambria County Parcels 202405",
+  "owner": null,
+  "id": "PARCELID",
+  "acres": null,
+  "maxRecords": 2000
+ },
+ "Centre": {
+  "url": "https://maps.pasda.psu.edu/arcgis/rest/services/pasda/CentreCounty/MapServer/0",
+  "layer": "Centre County - Parcels 202501",
+  "owner": null,
+  "id": "PARCEL_TYP",
+  "acres": "MAP_ACRES",
+  "maxRecords": 2000
+ },
+ "Chester": {
+  "url": "https://maps.pasda.psu.edu/arcgis/rest/services/pasda/ChesterCounty/MapServer/11",
+  "layer": "Chester County Parcels 202610",
+  "owner": null,
+  "id": "PIN_MAP",
+  "acres": "ACRE_PLAN_",
+  "maxRecords": 2000
+ },
+ "Columbia": {
+  "url": "https://maps.pasda.psu.edu/arcgis/rest/services/pasda/ColumbiaCounty/MapServer/2",
+  "layer": "Columbia County Tax Parcels 202402",
+  "owner": null,
+  "id": "PIN",
+  "acres": null,
+  "maxRecords": 2000
+ },
+ "Crawford": {
+  "url": "https://maps.pasda.psu.edu/arcgis/rest/services/pasda/CrawfordCounty/MapServer/18",
+  "layer": "Crawford County Parcels 202403",
+  "owner": null,
+  "id": "CAMA_PIN",
+  "acres": null,
+  "maxRecords": 2000
+ },
+ "Cumberland": {
+  "url": "https://maps.pasda.psu.edu/arcgis/rest/services/pasda/CumberlandCounty/MapServer/4",
+  "layer": "Cumberland County Tax Parcels 202601",
+  "owner": null,
+  "id": "PID",
+  "acres": null,
+  "maxRecords": 2000
+ },
+ "Dauphin": {
+  "url": "https://maps.pasda.psu.edu/arcgis/rest/services/pasda/DauphinCounty/MapServer/0",
+  "layer": "DauphinCountyParcels202205",
+  "owner": null,
+  "id": "UPI",
+  "acres": "acres",
+  "maxRecords": 2000
+ },
+ "Fayette": {
+  "url": "https://maps.pasda.psu.edu/arcgis/rest/services/pasda/FayetteCounty/MapServer/2",
+  "layer": "Fayette County Parcels region 202602",
+  "owner": null,
+  "id": "TAXIDNUM",
+  "acres": null,
+  "maxRecords": 2000
+ },
+ "Forest": {
+  "url": "https://maps.pasda.psu.edu/arcgis/rest/services/pasda/ForestCounty/MapServer/3",
+  "layer": "Forest County Parcels 202602",
+  "owner": "OWNER1",
+  "id": "PARCEL",
+  "acres": "ACRES",
+  "maxRecords": 2000
+ },
+ "Franklin": {
+  "url": "https://maps.pasda.psu.edu/arcgis/rest/services/pasda/FranklinCounty/MapServer/0",
+  "layer": "Franklin County Parcels 202606",
+  "owner": "OWNER_FNAM",
+  "id": "FC_Parcels",
+  "acres": "BASE_ACRES",
+  "maxRecords": 2000
+ },
+ "Fulton": {
+  "url": "https://maps.pasda.psu.edu/arcgis/rest/services/pasda/FultonCounty/MapServer/0",
+  "layer": "Fulton County Parcels 202110",
+  "owner": null,
+  "id": "PIN",
+  "acres": null,
+  "maxRecords": 2000
+ },
+ "Greene": {
+  "url": "https://services7.arcgis.com/0JhPFgxDlwicqVHq/arcgis/rest/services/TaxParcels/FeatureServer/0",
+  "layer": "TaxParcels",
+  "owner": null,
+  "id": "TAXIDNUM",
+  "acres": null,
+  "maxRecords": 1000
+ },
+ "Indiana": {
+  "url": "https://maps.pasda.psu.edu/arcgis/rest/services/pasda/IndianaCounty/MapServer/5",
+  "layer": "Indiana County - Parcels 202311",
+  "owner": null,
+  "id": "GIS_PIN",
+  "acres": "ACRES",
+  "maxRecords": 2000
+ },
+ "Jefferson": {
+  "url": "https://services1.arcgis.com/qXvbYftT9ld1YWzi/arcgis/rest/services/Jefferson_County_Parcels_View/FeatureServer/0",
+  "layer": "JeffersonCountyParcels",
+  "owner": "OwnerName",
+  "id": "ParcelId",
+  "acres": null,
+  "maxRecords": 2000
+ },
+ "Juniata": {
+  "url": "https://maps.pasda.psu.edu/arcgis/rest/services/pasda/JuniataCounty/MapServer/0",
+  "layer": "Juniata County - Parcels 202408",
+  "owner": "Owners_Nam",
+  "id": "PIN",
+  "acres": null,
+  "maxRecords": 2000
+ },
+ "Lancaster": {
+  "url": "https://maps.pasda.psu.edu/arcgis/rest/services/pasda/LancasterCounty/MapServer/21",
+  "layer": "Lancaster County Parcels 202609",
+  "owner": null,
+  "id": null,
+  "acres": null,
+  "maxRecords": 2000
+ },
+ "Lehigh": {
+  "url": "https://maps.pasda.psu.edu/arcgis/rest/services/pasda/LehighCounty/MapServer/5",
+  "layer": "Lehigh County Parcels 202108",
+  "owner": null,
+  "id": "PIN",
+  "acres": null,
+  "maxRecords": 2000
+ },
+ "Lycoming": {
+  "url": "https://maps.pasda.psu.edu/arcgis/rest/services/pasda/LycomingCounty/MapServer/0",
+  "layer": "Lycoming County - Parcels 202603",
+  "owner": null,
+  "id": "PARCEL",
+  "acres": "DEED_ACRES",
+  "maxRecords": 2000
+ },
+ "MIfflin": {
+  "url": "https://maps.pasda.psu.edu/arcgis/rest/services/pasda/MIfflinCounty/MapServer/0",
+  "layer": "MifflinCountyParcels202509",
+  "owner": null,
+  "id": null,
+  "acres": "DEED_ACRES",
+  "maxRecords": 2000
+ },
+ "Mercer": {
+  "url": "https://maps.pasda.psu.edu/arcgis/rest/services/pasda/MercerCounty/MapServer/0",
+  "layer": "Mercer County Tax Parcels 202603",
+  "owner": "Comb_Owner",
+  "id": "Parcel_Id",
+  "acres": "Acreage",
+  "maxRecords": 2000
+ },
+ "Monroe": {
+  "url": "https://maps.pasda.psu.edu/arcgis/rest/services/pasda/MonroeCounty/MapServer/1",
+  "layer": "Monroe County Parcels 202203",
+  "owner": null,
+  "id": "MAPNUMBER",
+  "acres": null,
+  "maxRecords": 2000
+ },
+ "Montgomery": {
+  "url": "https://maps.pasda.psu.edu/arcgis/rest/services/pasda/MontgomeryCounty/MapServer/14",
+  "layer": "Montgomery County - Parcels 202512",
+  "owner": null,
+  "id": "TAXPIN",
+  "acres": "LAND_ACRES",
+  "maxRecords": 2000
+ },
+ "Montour": {
+  "url": "https://maps.pasda.psu.edu/arcgis/rest/services/pasda/MontourCounty/MapServer/2",
+  "layer": "Montour County Tax Parcels 202402",
+  "owner": null,
+  "id": "PIN",
+  "acres": null,
+  "maxRecords": 2000
+ },
+ "Northampton": {
+  "url": "https://services2.arcgis.com/NlbUAihbvA50xxJw/arcgis/rest/services/Northampton_Parcels/FeatureServer/0",
+  "layer": "Northampton County Parcels",
+  "owner": "OWNERS_NAM",
+  "id": "PARCEL_ID",
+  "acres": "GIS_ACREAG",
+  "maxRecords": 2000
+ },
+ "Perry": {
+  "url": "https://maps.pasda.psu.edu/arcgis/rest/services/pasda/PerryCounty/MapServer/1",
+  "layer": "Perry County Parcels 202108",
+  "owner": null,
+  "id": "PIN",
+  "acres": null,
+  "maxRecords": 2000
+ },
+ "Snyder": {
+  "url": "https://maps.pasda.psu.edu/arcgis/rest/services/pasda/SnyderCounty/MapServer/10",
+  "layer": "Snyder County - Parcel Polygons 202605",
+  "owner": null,
+  "id": "PIN",
+  "acres": null,
+  "maxRecords": 2000
+ },
+ "Tioga": {
+  "url": "https://services8.arcgis.com/mPYSjtNNUmUOBSIN/arcgis/rest/services/Tioga_County_WFL1/FeatureServer/12",
+  "layer": "Parcels",
+  "owner": "SLH_OWN_NAME",
+  "id": null,
+  "acres": "PRC_TTL_LND_AREA_ACRES",
+  "maxRecords": 2000
+ },
+ "Union": {
+  "url": "https://maps.pasda.psu.edu/arcgis/rest/services/pasda/UnionCounty/MapServer/10",
+  "layer": "Union County - Tax Parcels 202605",
+  "owner": null,
+  "id": "Parcel",
+  "acres": null,
+  "maxRecords": 2000
+ },
+ "Venango": {
+  "url": "https://maps.pasda.psu.edu/arcgis/rest/services/pasda/VenangoCounty/MapServer/1",
+  "layer": "Venango Parcels 202306",
+  "owner": null,
+  "id": "ParcelNumb",
+  "acres": null,
+  "maxRecords": 2000
+ },
+ "Washington": {
+  "url": "https://maps.pasda.psu.edu/arcgis/rest/services/pasda/WashingtonCounty/MapServer/7",
+  "layer": "Washington County Parcels 20260816",
+  "owner": null,
+  "id": "PIN",
+  "acres": "parcel_acres",
+  "maxRecords": 2000
+ },
+ "Wayne": {
+  "url": "https://services1.arcgis.com/VMKRr2Ecl6EFwJpm/arcgis/rest/services/TaxParcels/FeatureServer/0",
+  "layer": "TaxParcels",
+  "owner": "CurrentOwnership",
+  "id": "PARCELNO",
+  "acres": "GISACRE",
+  "maxRecords": 2000
+ },
+ "Wyoming": {
+  "url": "https://maps.pasda.psu.edu/arcgis/rest/services/pasda/WyomingCounty/MapServer/2",
+  "layer": "Wyoming County - Parcels 202405",
+  "owner": "Owner",
+  "id": "Pin",
+  "acres": "Coal_acres",
+  "maxRecords": 2000
+ },
+ "York": {
+  "url": "https://maps.pasda.psu.edu/arcgis/rest/services/pasda/YorkCounty/MapServer/31",
+  "layer": "York County - Parcels 202209",
+  "owner": "OWNER_FULL",
+  "id": "PARCEL",
+  "acres": "ACRES",
+  "maxRecords": 2000
+ }
+}
